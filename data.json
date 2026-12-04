@@ -1244,8 +1244,8 @@
     "WHIP": "1.542",
     "ERA+": "69.120",
     "PFP": "Y",
-    "Bat Song": "",
-    "Pitch Song": ""
+    "Bat Song": "Y",
+    "Pitch Song": "Y"
   },
   {
     "Name": "Slaris",
@@ -1364,7 +1364,7 @@
     "WHIP": "2.000",
     "ERA+": "",
     "PFP": "Y",
-    "Bat Song": "",
+    "Bat Song": "Y",
     "Pitch Song": ""
   },
   {
