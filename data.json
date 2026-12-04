@@ -2012,7 +2012,7 @@
     "WHIP": "",
     "ERA+": "",
     "PFP": "Y",
-    "Bat Song": "",
+    "Bat Song": "Y",
     "Pitch Song": ""
   },
   {
@@ -2132,7 +2132,7 @@
     "WHIP": "1.265",
     "ERA+": "97.658",
     "PFP": "Y",
-    "Bat Song": "Y",
+    "Bat Song": "",
     "Pitch Song": ""
   },
   {
@@ -2469,7 +2469,7 @@
     "ERA+": "55.528",
     "PFP": "Y",
     "Bat Song": "",
-    "Pitch Song": ""
+    "Pitch Song": "Y"
   },
   {
     "Name": "SFIDA",
