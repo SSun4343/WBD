@@ -1628,7 +1628,7 @@
     "WHIP": "",
     "ERA+": "",
     "PFP": "Y",
-    "Bat Song": "",
+    "Bat Song": "Y",
     "Pitch Song": ""
   },
   {
@@ -1875,7 +1875,7 @@
     "Name": "明智ナオユキ",
     "L": "J",
     "Index": "129",
-    "Team": "",
+    "Team": "45",
     "Title": "",
     "Skin": "",
     "AB": "4",
