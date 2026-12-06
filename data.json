@@ -1364,7 +1364,7 @@
     "WHIP": "2.000",
     "ERA+": "",
     "PFP": "Y",
-    "Bat Song": "Y",
+    "Bat Song": "",
     "Pitch Song": ""
   },
   {
@@ -1388,7 +1388,7 @@
     "WHIP": "1.051",
     "ERA+": "179.744",
     "PFP": "Y",
-    "Bat Song": "Y",
+    "Bat Song": "",
     "Pitch Song": ""
   },
   {
@@ -1676,7 +1676,7 @@
     "WHIP": "1.125",
     "ERA+": "117.761",
     "PFP": "Y",
-    "Bat Song": "Y",
+    "Bat Song": "",
     "Pitch Song": ""
   },
   {
@@ -1700,7 +1700,7 @@
     "WHIP": "1.276",
     "ERA+": "103.680",
     "PFP": "Y",
-    "Bat Song": "Y",
+    "Bat Song": "",
     "Pitch Song": ""
   },
   {
@@ -1796,8 +1796,8 @@
     "WHIP": "0.857",
     "ERA+": "161.430",
     "PFP": "Y",
-    "Bat Song": "Y",
-    "Pitch Song": "Y"
+    "Bat Song": "",
+    "Pitch Song": ""
   },
   {
     "Name": "Chunsik03",
@@ -2132,8 +2132,8 @@
     "WHIP": "1.265",
     "ERA+": "97.658",
     "PFP": "Y",
-    "Bat Song": "Y",
-    "Pitch Song": "Y"
+    "Bat Song": "",
+    "Pitch Song": ""
   },
   {
     "Name": "쟈가리코",
@@ -2156,7 +2156,7 @@
     "WHIP": "0.794",
     "ERA+": "168.019",
     "PFP": "Y",
-    "Bat Song": "Y",
+    "Bat Song": "",
     "Pitch Song": ""
   },
   {
@@ -2276,8 +2276,8 @@
     "WHIP": "1.174",
     "ERA+": "66.968",
     "PFP": "Y",
-    "Bat Song": "Y",
-    "Pitch Song": "Y"
+    "Bat Song": "",
+    "Pitch Song": ""
   },
   {
     "Name": "木賊（とくさ）",
@@ -2469,7 +2469,7 @@
     "ERA+": "55.528",
     "PFP": "Y",
     "Bat Song": "",
-    "Pitch Song": "Y"
+    "Pitch Song": ""
   },
   {
     "Name": "SFIDA",
@@ -2540,8 +2540,8 @@
     "WHIP": "1.426",
     "ERA+": "75.362",
     "PFP": "Y",
-    "Bat Song": "Y",
-    "Pitch Song": "Y"
+    "Bat Song": "",
+    "Pitch Song": ""
   },
   {
     "Name": "Kenomo",
@@ -2660,8 +2660,8 @@
     "WHIP": "",
     "ERA+": "",
     "PFP": "Y",
-    "Bat Song": "Y",
-    "Pitch Song": "Y"
+    "Bat Song": "",
+    "Pitch Song": ""
   },
   {
     "Name": "_앰프_",
@@ -2708,8 +2708,8 @@
     "WHIP": "",
     "ERA+": "",
     "PFP": "Y",
-    "Bat Song": "Y",
-    "Pitch Song": "Y"
+    "Bat Song": "",
+    "Pitch Song": ""
   },
   {
     "Name": "白霜らいふ",
@@ -2756,8 +2756,8 @@
     "WHIP": "0.793",
     "ERA+": "154.803",
     "PFP": "Y",
-    "Bat Song": "Y",
-    "Pitch Song": "Y"
+    "Bat Song": "",
+    "Pitch Song": ""
   },
   {
     "Name": "Penguin_iDOL",
@@ -2804,8 +2804,8 @@
     "WHIP": "0.882",
     "ERA+": "272.240",
     "PFP": "Y",
-    "Bat Song": "Y",
-    "Pitch Song": "Y"
+    "Bat Song": "",
+    "Pitch Song": ""
   },
   {
     "Name": "紅さかな",
@@ -2852,8 +2852,8 @@
     "WHIP": "0.333",
     "ERA+": "",
     "PFP": "Y",
-    "Bat Song": "Y",
-    "Pitch Song": "Y"
+    "Bat Song": "",
+    "Pitch Song": ""
   },
   {
     "Name": "vovopo 보보포",
@@ -3092,8 +3092,8 @@
     "WHIP": "1.257",
     "ERA+": "93.766",
     "PFP": "Y",
-    "Bat Song": "Y",
-    "Pitch Song": "Y"
+    "Bat Song": "",
+    "Pitch Song": ""
   },
   {
     "Name": "もみもみもみじ",
@@ -3213,7 +3213,7 @@
     "ERA+": "",
     "PFP": "Y",
     "Bat Song": "Y",
-    "Pitch Song": "Y"
+    "Pitch Song": ""
   },
   {
     "Name": "初見そら Sora Hazmi",
@@ -3788,8 +3788,8 @@
     "WHIP": "",
     "ERA+": "",
     "PFP": "Y",
-    "Bat Song": "Y",
-    "Pitch Song": "Y"
+    "Bat Song": "",
+    "Pitch Song": ""
   },
   {
     "Name": "MAX_GaeBolg",
@@ -5588,8 +5588,8 @@
     "WHIP": "1.778",
     "ERA+": "49.975",
     "PFP": "Y",
-    "Bat Song": "Y",
-    "Pitch Song": "Y"
+    "Bat Song": "",
+    "Pitch Song": ""
   },
   {
     "Name": "ibqrqki",
@@ -8708,7 +8708,7 @@
     "WHIP": "",
     "ERA+": "",
     "PFP": "Y",
-    "Bat Song": "Y",
+    "Bat Song": "",
     "Pitch Song": ""
   },
   {
@@ -10004,8 +10004,8 @@
     "WHIP": "",
     "ERA+": "",
     "PFP": "Y",
-    "Bat Song": "Y",
-    "Pitch Song": "Y"
+    "Bat Song": "",
+    "Pitch Song": ""
   },
   {
     "Name": "Fliff",
