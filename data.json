@@ -2132,8 +2132,8 @@
     "WHIP": "1.265",
     "ERA+": "97.658",
     "PFP": "Y",
-    "Bat Song": "",
-    "Pitch Song": ""
+    "Bat Song": "Y",
+    "Pitch Song": "Y"
   },
   {
     "Name": "쟈가리코",
@@ -8708,7 +8708,7 @@
     "WHIP": "",
     "ERA+": "",
     "PFP": "Y",
-    "Bat Song": "",
+    "Bat Song": "Y",
     "Pitch Song": ""
   },
   {
