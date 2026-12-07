@@ -1676,7 +1676,7 @@
     "WHIP": "1.125",
     "ERA+": "117.761",
     "PFP": "Y",
-    "Bat Song": "",
+    "Bat Song": "Y",
     "Pitch Song": ""
   },
   {
@@ -2540,8 +2540,8 @@
     "WHIP": "1.426",
     "ERA+": "75.362",
     "PFP": "Y",
-    "Bat Song": "",
-    "Pitch Song": ""
+    "Bat Song": "Y",
+    "Pitch Song": "Y"
   },
   {
     "Name": "Kenomo",
