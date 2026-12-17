@@ -1388,8 +1388,8 @@
     "WHIP": "1.051",
     "ERA+": "179.744",
     "PFP": "Y",
-    "Bat Song": "Y",
-    "Pitch Song": "Y"
+    "Bat Song": "",
+    "Pitch Song": ""
   },
   {
     "Name": "-라후이-",
@@ -1676,7 +1676,7 @@
     "WHIP": "1.125",
     "ERA+": "117.761",
     "PFP": "Y",
-    "Bat Song": "Y",
+    "Bat Song": "",
     "Pitch Song": "Y"
   },
   {
@@ -2540,7 +2540,7 @@
     "WHIP": "1.426",
     "ERA+": "75.362",
     "PFP": "Y",
-    "Bat Song": "Y",
+    "Bat Song": "",
     "Pitch Song": "Y"
   },
   {
@@ -3212,7 +3212,7 @@
     "WHIP": "",
     "ERA+": "",
     "PFP": "Y",
-    "Bat Song": "Y",
+    "Bat Song": "",
     "Pitch Song": ""
   },
   {
@@ -7172,7 +7172,7 @@
     "WHIP": "",
     "ERA+": "",
     "PFP": "Y",
-    "Bat Song": "Y",
+    "Bat Song": "",
     "Pitch Song": ""
   },
   {
@@ -7412,8 +7412,8 @@
     "WHIP": "",
     "ERA+": "",
     "PFP": "Y",
-    "Bat Song": "Y",
-    "Pitch Song": "Y"
+    "Bat Song": "",
+    "Pitch Song": ""
   },
   {
     "Name": "［Jokyo］状況",
@@ -7652,8 +7652,8 @@
     "WHIP": "",
     "ERA+": "",
     "PFP": "Y",
-    "Bat Song": "Y",
-    "Pitch Song": "Y"
+    "Bat Song": "",
+    "Pitch Song": ""
   },
   {
     "Name": "濃いめのラー油",
@@ -8684,8 +8684,8 @@
     "WHIP": "1.583",
     "ERA+": "65.675",
     "PFP": "Y",
-    "Bat Song": "Y",
-    "Pitch Song": "Y"
+    "Bat Song": "",
+    "Pitch Song": ""
   },
   {
     "Name": "kanasan18",
@@ -8708,7 +8708,7 @@
     "WHIP": "",
     "ERA+": "",
     "PFP": "Y",
-    "Bat Song": "Y",
+    "Bat Song": "",
     "Pitch Song": ""
   },
   {
@@ -9812,7 +9812,7 @@
     "WHIP": "7.000",
     "ERA+": "15.051",
     "PFP": "",
-    "Bat Song": "Y",
+    "Bat Song": "",
     "Pitch Song": ""
   },
   {
@@ -10004,7 +10004,7 @@
     "WHIP": "",
     "ERA+": "",
     "PFP": "Y",
-    "Bat Song": "Y",
+    "Bat Song": "",
     "Pitch Song": ""
   },
   {
