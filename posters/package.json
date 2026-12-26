@@ -1,0 +1,8 @@
+{
+  "name": "wbd-poster-assets",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "fast-png": "8.0.0"
+  }
+}
